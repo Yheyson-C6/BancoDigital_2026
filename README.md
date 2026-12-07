@@ -23,7 +23,7 @@ El proyecto simula un caso real del sector bancario, desde la creación y depura
 
 ## 🗂️ Estructura del Proyecto
 
-```bash
+```bash de la estructura
 BanacoDigital_2026/
 │
 ├── data/
